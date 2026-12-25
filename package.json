@@ -47,7 +47,7 @@
     "eslint-config-upleveled": "11.0.3",
     "p-map": "7.1.2",
     "prettier": "3.10.3",
-    "stylelint": "17.16.0",
+    "stylelint": "18.2.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vitest": "4.1.11"
